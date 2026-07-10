@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Limassol Shore Excursions">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B4F6C"/>
+      <stop offset="100%" stop-color="#062F42"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A574"/>
+      <stop offset="55%" stop-color="#B87333"/>
+      <stop offset="100%" stop-color="#8F5520"/>
+    </linearGradient>
+  </defs>
+  <circle cx="40" cy="40" r="40" fill="url(#sea)"/>
+  <!-- Aphrodite shell (scallop) -->
+  <g transform="translate(40 34)">
+    <path fill="url(#shell)" d="M0-16 C10-16 18-8 18 0 C18 10 10 18 0 18 C-10 18 -18 10 -18 0 C-18-8 -10-16 0-16 Z"/>
+    <path fill="none" stroke="#0B4F6C" stroke-width="1.2" stroke-linecap="round" opacity="0.55"
+      d="M0 16 V-14 M-8 14 Q-4 0 -6 -12 M8 14 Q4 0 6 -12 M-14 8 Q-8 -2 -12 -8 M14 8 Q8 -2 12 -8"/>
+    <ellipse cx="0" cy="14" rx="7" ry="3.2" fill="#8F5520" opacity="0.85"/>
+  </g>
+  <!-- Mediterranean wave under shell -->
+  <path fill="#1A6B8A" opacity="0.9"
+    d="M0 58 C12 52 20 62 32 56 C44 50 52 60 64 54 C72 50 76 54 80 52 V80 H0 Z"/>
+  <path fill="#B87333" opacity="0.35"
+    d="M0 64 C14 58 22 68 36 62 C50 56 58 66 72 60 C76 58 78 60 80 58 V80 H0 Z"/>
+</svg>

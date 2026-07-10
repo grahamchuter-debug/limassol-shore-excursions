@@ -1,0 +1,57 @@
+[
+  {
+    "date": "2026-05-12",
+    "ship": "Celestyal Journey",
+    "cruiseLine": "Celestyal",
+    "arrival": "07:00",
+    "departure": "17:00",
+    "timeInPort": "10h",
+    "terminal": "Limassol New Port",
+    "callType": "Day call",
+    "notes": "Sample schedule entry — confirm with cruise line"
+  },
+  {
+    "date": "2026-06-03",
+    "ship": "MSC Orchestra",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "08:00",
+    "departure": "18:00",
+    "timeInPort": "10h",
+    "terminal": "Limassol New Port",
+    "callType": "Day call",
+    "notes": "Sample schedule entry — confirm with cruise line"
+  },
+  {
+    "date": "2026-06-18",
+    "ship": "Celebrity Infinity",
+    "cruiseLine": "Celebrity Cruises",
+    "arrival": "07:30",
+    "departure": "16:00",
+    "timeInPort": "8.5h",
+    "terminal": "Limassol New Port",
+    "callType": "Day call",
+    "notes": "Sample schedule entry — confirm with cruise line"
+  },
+  {
+    "date": "2026-07-09",
+    "ship": "Norwegian Escape",
+    "cruiseLine": "Norwegian Cruise Line",
+    "arrival": "06:00",
+    "departure": "16:00",
+    "timeInPort": "10h",
+    "terminal": "Limassol New Port",
+    "callType": "Day call",
+    "notes": "Sample schedule entry — confirm with cruise line"
+  },
+  {
+    "date": "2026-09-14",
+    "ship": "Viking Sea",
+    "cruiseLine": "Viking",
+    "arrival": "08:00",
+    "departure": "17:00",
+    "timeInPort": "9h",
+    "terminal": "Limassol New Port",
+    "callType": "Day call",
+    "notes": "Sample schedule entry — confirm with cruise line"
+  }
+]

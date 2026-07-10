@@ -1,0 +1,41 @@
+{
+  "name": "limassol-shore-excursions",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "check-links": "node scripts/check-links.mjs",
+    "seo-qa": "node scripts/seo-qa.mjs",
+    "download:images": "node scripts/download-limassol-images.mjs",
+    "generate:data": "node scripts/generate-limassol-data.mjs",
+    "qa:world2": "node ../World-2.0/scripts/world2-audit.js",
+    "deploy": "npm run build && wrangler deploy",
+    "pages:deploy": "npm run build && wrangler pages deploy out --project-name=limassol-shore-excursions",
+    "optimize:images": "node scripts/optimize-images.mjs",
+    "prebuild": "node scripts/optimize-images.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "next": "16.2.9",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.9",
+    "sharp": "^0.33.5",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "wrangler": "^4.106.0"
+  }
+}
