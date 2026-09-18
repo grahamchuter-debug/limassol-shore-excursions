@@ -1,57 +1,599 @@
 [
   {
-    "date": "2026-05-12",
-    "ship": "Celestyal Journey",
-    "cruiseLine": "Celestyal",
+    "date": "2026-08-02",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "19:00",
+    "callType": "Port of call",
+    "timeInPort": "12h"
+  },
+  {
+    "date": "2026-08-24",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "08:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2026-09-07",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "11h"
+  },
+  {
+    "date": "2026-09-15",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "08:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "9h"
+  },
+  {
+    "date": "2026-09-19",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "08:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "9h"
+  },
+  {
+    "date": "2026-09-27",
+    "ship": "Aurora",
+    "cruiseLine": "P & O Cruises",
+    "arrival": "",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-09-28",
+    "ship": "Oceania Nautica",
+    "cruiseLine": "Oceania Cruises",
+    "arrival": "11:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2026-10-02",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-10-07",
+    "ship": "Brilliance Of The Seas",
+    "cruiseLine": "Royal Caribbean Cruises",
+    "arrival": "11:00",
+    "departure": "21:00",
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2026-10-09",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-10-19",
+    "ship": "Azamara Quest",
+    "cruiseLine": "Azamara Cruises",
+    "arrival": "08:00",
+    "departure": "22:00",
+    "callType": "Port of call",
+    "timeInPort": "14h"
+  },
+  {
+    "date": "2026-10-23",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-10-29",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2026-11-06",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-11-08",
+    "ship": "Balmoral",
+    "cruiseLine": "Fred Olsen Cruise Lines",
+    "arrival": "",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-11-09",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2026-11-13",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-11-20",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-11-20",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2026-11-27",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-12-01",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2026-12-03",
+    "ship": "Seven Seas Voyager",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "11:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2026-12-11",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-12-18",
+    "ship": "Crown Iris",
+    "cruiseLine": "Mano Maritime",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2026-12-22",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2026-12-30",
+    "ship": "Seven Seas Navigator",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "07:00",
+    "departure": "16:00",
+    "callType": "Port of call",
+    "timeInPort": "9h"
+  },
+  {
+    "date": "2027-01-02",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2027-01-09",
+    "ship": "Seven Seas Navigator",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "11:00",
+    "departure": "19:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-01-21",
+    "ship": "Seven Seas Navigator",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "09:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2027-03-20",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2027-03-31",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2027-04-04",
+    "ship": "Spirit Of Adventure",
+    "cruiseLine": "Saga Cruises",
+    "arrival": "09:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "9h"
+  },
+  {
+    "date": "2027-04-07",
+    "ship": "Azamara Onward",
+    "cruiseLine": "Azamara Cruises",
+    "arrival": "13:30",
+    "departure": "20:00",
+    "callType": "Port of call",
+    "timeInPort": "6h 30m"
+  },
+  {
+    "date": "2027-05-04",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "11h"
+  },
+  {
+    "date": "2027-05-12",
+    "ship": "Seven Seas Splendor",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "07:00",
+    "departure": "16:00",
+    "callType": "Port of call",
+    "timeInPort": "9h"
+  },
+  {
+    "date": "2027-05-23",
+    "ship": "Rhapsody Of The Seas",
+    "cruiseLine": "Royal Caribbean Cruises",
+    "arrival": "07:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-05-30",
+    "ship": "Oceania Vista",
+    "cruiseLine": "Oceania Cruises",
+    "arrival": "07:00",
+    "departure": "16:00",
+    "callType": "Port of call",
+    "timeInPort": "9h"
+  },
+  {
+    "date": "2027-06-01",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "11h"
+  },
+  {
+    "date": "2027-06-11",
+    "ship": "Oceania Nautica",
+    "cruiseLine": "Oceania Cruises",
     "arrival": "07:00",
     "departure": "17:00",
-    "timeInPort": "10h",
-    "terminal": "Limassol New Port",
-    "callType": "Day call",
-    "notes": "Sample schedule entry — confirm with cruise line"
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
-    "date": "2026-06-03",
-    "ship": "MSC Orchestra",
+    "date": "2027-06-13",
+    "ship": "Rhapsody Of The Seas",
+    "cruiseLine": "Royal Caribbean Cruises",
+    "arrival": "07:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-06-27",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "11h"
+  },
+  {
+    "date": "2027-07-04",
+    "ship": "Rhapsody Of The Seas",
+    "cruiseLine": "Royal Caribbean Cruises",
+    "arrival": "07:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-07-25",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "11h"
+  },
+  {
+    "date": "2027-07-25",
+    "ship": "Rhapsody Of The Seas",
+    "cruiseLine": "Royal Caribbean Cruises",
+    "arrival": "07:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-08-15",
+    "ship": "Rhapsody Of The Seas",
+    "cruiseLine": "Royal Caribbean Cruises",
+    "arrival": "07:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-08-16",
+    "ship": "Arcadia",
+    "cruiseLine": "P & O Cruises",
+    "arrival": "",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2027-08-22",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "11h"
+  },
+  {
+    "date": "2027-09-01",
+    "ship": "Enchanted Princess",
+    "cruiseLine": "Princess Cruises",
+    "arrival": "09:00",
+    "departure": "21:00",
+    "callType": "Port of call",
+    "timeInPort": "12h"
+  },
+  {
+    "date": "2027-09-05",
+    "ship": "Rhapsody Of The Seas",
+    "cruiseLine": "Royal Caribbean Cruises",
+    "arrival": "07:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-09-07",
+    "ship": "Norwegian Sun",
+    "cruiseLine": "Norwegian Cruise Line",
+    "arrival": "08:00",
+    "departure": "14:00",
+    "callType": "Port of call",
+    "timeInPort": "6h"
+  },
+  {
+    "date": "2027-09-21",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "11h"
+  },
+  {
+    "date": "2027-09-26",
+    "ship": "Rhapsody Of The Seas",
+    "cruiseLine": "Royal Caribbean Cruises",
+    "arrival": "07:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-10-03",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "11h"
+  },
+  {
+    "date": "2027-10-03",
+    "ship": "Seven Seas Mariner",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "10:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-10-11",
+    "ship": "AIDAstella",
+    "cruiseLine": "AIDA",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2027-10-17",
+    "ship": "Rhapsody Of The Seas",
+    "cruiseLine": "Royal Caribbean Cruises",
+    "arrival": "07:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-10-22",
+    "ship": "MSC Sinfonia",
     "cruiseLine": "MSC Cruises",
+    "arrival": "09:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "6h"
+  },
+  {
+    "date": "2027-10-25",
+    "ship": "AIDAstella",
+    "cruiseLine": "AIDA",
+    "arrival": "13:00",
+    "departure": "",
+    "callType": "Port of call"
+  },
+  {
+    "date": "2027-10-25",
+    "ship": "Azamara Onward",
+    "cruiseLine": "Azamara Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10h",
-    "terminal": "Limassol New Port",
-    "callType": "Day call",
-    "notes": "Sample schedule entry — confirm with cruise line"
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
-    "date": "2026-06-18",
-    "ship": "Celebrity Infinity",
-    "cruiseLine": "Celebrity Cruises",
-    "arrival": "07:30",
-    "departure": "16:00",
-    "timeInPort": "8.5h",
-    "terminal": "Limassol New Port",
-    "callType": "Day call",
-    "notes": "Sample schedule entry — confirm with cruise line"
+    "date": "2027-10-26",
+    "ship": "Mein Schiff 5",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "11h"
   },
   {
-    "date": "2026-07-09",
-    "ship": "Norwegian Escape",
-    "cruiseLine": "Norwegian Cruise Line",
-    "arrival": "06:00",
-    "departure": "16:00",
-    "timeInPort": "10h",
-    "terminal": "Limassol New Port",
-    "callType": "Day call",
-    "notes": "Sample schedule entry — confirm with cruise line"
+    "date": "2027-10-28",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
   },
   {
-    "date": "2026-09-14",
-    "ship": "Viking Sea",
-    "cruiseLine": "Viking",
+    "date": "2027-11-08",
+    "ship": "MSC Lirica",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "10:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "7h"
+  },
+  {
+    "date": "2027-11-14",
+    "ship": "Explora I",
+    "cruiseLine": "Explora Journeys",
+    "arrival": "09:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-11-16",
+    "ship": "Azamara Journey",
+    "cruiseLine": "Azamara Cruises",
+    "arrival": "08:00",
+    "departure": "20:00",
+    "callType": "Port of call",
+    "timeInPort": "12h"
+  },
+  {
+    "date": "2027-11-23",
+    "ship": "Rotterdam",
+    "cruiseLine": "Holland America Line",
     "arrival": "08:00",
     "departure": "17:00",
-    "timeInPort": "9h",
-    "terminal": "Limassol New Port",
-    "callType": "Day call",
-    "notes": "Sample schedule entry — confirm with cruise line"
+    "callType": "Port of call",
+    "timeInPort": "9h"
+  },
+  {
+    "date": "2027-11-27",
+    "ship": "MSC World Europa",
+    "cruiseLine": "MSC Cruises",
+    "arrival": "09:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "9h"
+  },
+  {
+    "date": "2027-12-02",
+    "ship": "Oceania Allura",
+    "cruiseLine": "Oceania Cruises",
+    "arrival": "11:00",
+    "departure": "19:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-12-10",
+    "ship": "Oceania Allura",
+    "cruiseLine": "Oceania Cruises",
+    "arrival": "07:00",
+    "departure": "15:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
   }
 ]
